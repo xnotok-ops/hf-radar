@@ -1,373 +1,5 @@
 {
   "daily": {
-    "2026-11-22": {
-      "models": [
-        {
-          "id": "Qwen/Qwen3.8-27B",
-          "name": "Qwen/Qwen3.8-27B",
-          "likes": 20827,
-          "downloads": 6298190,
-          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "description": "image-text-to-text"
-        },
-        {
-          "id": "black-forest-labs/FLUX.1-dev",
-          "name": "black-forest-labs/FLUX.1-dev",
-          "likes": 16294,
-          "downloads": 418989,
-          "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "description": "text-to-image"
-        },
-        {
-          "id": "deepseek-ai/DeepSeek-R1",
-          "name": "deepseek-ai/DeepSeek-R1",
-          "likes": 14478,
-          "downloads": 1607298,
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-          "description": "text-generation"
-        },
-        {
-          "id": "Lightricks/LTX-2.5",
-          "name": "Lightricks/LTX-2.5",
-          "likes": 12967,
-          "downloads": 3000544,
-          "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "description": "image-to-video"
-        },
-        {
-          "id": "moonshotai/Kimi-K3",
-          "name": "moonshotai/Kimi-K3",
-          "likes": 12010,
-          "downloads": 731025,
-          "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "description": "image-text-to-text"
-        },
-        {
-          "id": "meta-llama/Llama-3.1-8B-Instruct",
-          "name": "meta-llama/Llama-3.1-8B-Instruct",
-          "likes": 9068,
-          "downloads": 4070382,
-          "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
-          "description": "text-generation"
-        },
-        {
-          "id": "stabilityai/stable-diffusion-xl-base-1.0",
-          "name": "stabilityai/stable-diffusion-xl-base-1.0",
-          "likes": 8496,
-          "downloads": 4793279,
-          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
-          "description": "text-to-image"
-        },
-        {
-          "id": "hexgrad/Kokoro-82M",
-          "name": "hexgrad/Kokoro-82M",
-          "likes": 7489,
-          "downloads": 13254461,
-          "url": "https://huggingface.co/hexgrad/Kokoro-82M",
-          "description": "text-to-speech"
-        },
-        {
-          "id": "Qwen/Qwen3.8-Flash-Next",
-          "name": "Qwen/Qwen3.8-Flash-Next",
-          "likes": 7390,
-          "downloads": 2601320,
-          "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
-          "description": "image-text-to-text"
-        },
-        {
-          "id": "MiniMaxAI/MiniMax-H3",
-          "name": "MiniMaxAI/MiniMax-H3",
-          "likes": 7156,
-          "downloads": 5827936,
-          "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
-          "description": "image-text-to-video"
-        },
-        {
-          "id": "facebook/sam3",
-          "name": "facebook/sam3",
-          "likes": 7151,
-          "downloads": 1850744,
-          "url": "https://huggingface.co/facebook/sam3",
-          "description": "mask-generation"
-        },
-        {
-          "id": "CompVis/stable-diffusion-v1-4",
-          "name": "CompVis/stable-diffusion-v1-4",
-          "likes": 7150,
-          "downloads": 433519,
-          "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4",
-          "description": "text-to-image"
-        },
-        {
-          "id": "black-forest-labs/FLUX.1-schnell",
-          "name": "black-forest-labs/FLUX.1-schnell",
-          "likes": 6894,
-          "downloads": 285533,
-          "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
-          "description": "text-to-image"
-        },
-        {
-          "id": "openai/whisper-large-v3",
-          "name": "openai/whisper-large-v3",
-          "likes": 6835,
-          "downloads": 3194927,
-          "url": "https://huggingface.co/openai/whisper-large-v3",
-          "description": "automatic-speech-recognition"
-        },
-        {
-          "id": "meta-llama/Meta-Llama-3-8B",
-          "name": "meta-llama/Meta-Llama-3-8B",
-          "likes": 6811,
-          "downloads": 95510,
-          "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B",
-          "description": "text-generation"
-        }
-      ],
-      "datasets": [
-        {
-          "id": "fka/prompts.chat",
-          "name": "fka/prompts.chat",
-          "likes": 9967,
-          "downloads": 21779,
-          "url": "https://huggingface.co/datasets/fka/prompts.chat",
-          "description": "Dataset"
-        },
-        {
-          "id": "HuggingFaceFW/fineweb",
-          "name": "HuggingFaceFW/fineweb",
-          "likes": 3797,
-          "downloads": 363449,
-          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
-          "description": "Dataset"
-        },
-        {
-          "id": "Anthropic/hh-rlhf",
-          "name": "Anthropic/hh-rlhf",
-          "likes": 2510,
-          "downloads": 46971,
-          "url": "https://huggingface.co/datasets/Anthropic/hh-rlhf",
-          "description": "Dataset"
-        },
-        {
-          "id": "openai/gsm8k",
-          "name": "openai/gsm8k",
-          "likes": 2107,
-          "downloads": 1252881,
-          "url": "https://huggingface.co/datasets/openai/gsm8k",
-          "description": "Dataset"
-        },
-        {
-          "id": "wikimedia/wikipedia",
-          "name": "wikimedia/wikipedia",
-          "likes": 1768,
-          "downloads": 332821,
-          "url": "https://huggingface.co/datasets/wikimedia/wikipedia",
-          "description": "Dataset"
-        },
-        {
-          "id": "nvidia/simready-assets",
-          "name": "nvidia/simready-assets",
-          "likes": 1720,
-          "downloads": 1737165,
-          "url": "https://huggingface.co/datasets/nvidia/simready-assets",
-          "description": "Dataset"
-        },
-        {
-          "id": "Open-Orca/OpenOrca",
-          "name": "Open-Orca/OpenOrca",
-          "likes": 1630,
-          "downloads": 11749,
-          "url": "https://huggingface.co/datasets/Open-Orca/OpenOrca",
-          "description": "Dataset"
-        },
-        {
-          "id": "OpenAssistant/oasst1",
-          "name": "OpenAssistant/oasst1",
-          "likes": 1627,
-          "downloads": 42539,
-          "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
-          "description": "Dataset"
-        },
-        {
-          "id": "HuggingFaceFW/fineweb-edu",
-          "name": "HuggingFaceFW/fineweb-edu",
-          "likes": 1448,
-          "downloads": 453417,
-          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
-          "description": "Dataset"
-        },
-        {
-          "id": "tatsu-lab/alpaca",
-          "name": "tatsu-lab/alpaca",
-          "likes": 1398,
-          "downloads": 92262,
-          "url": "https://huggingface.co/datasets/tatsu-lab/alpaca",
-          "description": "Dataset"
-        },
-        {
-          "id": "databricks/databricks-dolly-15k",
-          "name": "databricks/databricks-dolly-15k",
-          "likes": 1386,
-          "downloads": 61004,
-          "url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k",
-          "description": "Dataset"
-        },
-        {
-          "id": "Vyber07/cyber-security",
-          "name": "Vyber07/cyber-security",
-          "likes": 1380,
-          "downloads": 28737,
-          "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
-          "description": "Dataset"
-        },
-        {
-          "id": "roneneldan/TinyStories",
-          "name": "roneneldan/TinyStories",
-          "likes": 1297,
-          "downloads": 209102,
-          "url": "https://huggingface.co/datasets/roneneldan/TinyStories",
-          "description": "Dataset"
-        },
-        {
-          "id": "gsdf/EasyNegative",
-          "name": "gsdf/EasyNegative",
-          "likes": 1247,
-          "downloads": 4023,
-          "url": "https://huggingface.co/datasets/gsdf/EasyNegative",
-          "description": "Dataset"
-        },
-        {
-          "id": "nvidia/PhysicalAI-Autonomous-Vehicles",
-          "name": "nvidia/PhysicalAI-Autonomous-Vehicles",
-          "likes": 1233,
-          "downloads": 255760,
-          "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles",
-          "description": "Dataset"
-        }
-      ],
-      "spaces": [
-        {
-          "id": "enzostvs/deepsite",
-          "name": "enzostvs/deepsite",
-          "likes": 16604,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/enzostvs/deepsite",
-          "description": "docker"
-        },
-        {
-          "id": "open-llm-leaderboard/open_llm_leaderboard",
-          "name": "open-llm-leaderboard/open_llm_leaderboard",
-          "likes": 14167,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
-          "description": "docker"
-        },
-        {
-          "id": "jbilcke-hf/ai-comic-factory",
-          "name": "jbilcke-hf/ai-comic-factory",
-          "likes": 11335,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/jbilcke-hf/ai-comic-factory",
-          "description": "docker"
-        },
-        {
-          "id": "Kwai-Kolors/Kolors-Virtual-Try-On",
-          "name": "Kwai-Kolors/Kolors-Virtual-Try-On",
-          "likes": 10227,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/Kwai-Kolors/Kolors-Virtual-Try-On",
-          "description": "gradio"
-        },
-        {
-          "id": "black-forest-labs/FLUX.1-dev",
-          "name": "black-forest-labs/FLUX.1-dev",
-          "likes": 9586,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/black-forest-labs/FLUX.1-dev",
-          "description": "gradio"
-        },
-        {
-          "id": "mteb/leaderboard",
-          "name": "mteb/leaderboard",
-          "likes": 7786,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/mteb/leaderboard",
-          "description": "docker"
-        },
-        {
-          "id": "dalle-mini/dalle-mini",
-          "name": "dalle-mini/dalle-mini",
-          "likes": 5755,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/dalle-mini/dalle-mini",
-          "description": "static"
-        },
-        {
-          "id": "AP123/IllusionDiffusion",
-          "name": "AP123/IllusionDiffusion",
-          "likes": 5462,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/AP123/IllusionDiffusion",
-          "description": "gradio"
-        },
-        {
-          "id": "black-forest-labs/FLUX.1-schnell",
-          "name": "black-forest-labs/FLUX.1-schnell",
-          "likes": 5165,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/black-forest-labs/FLUX.1-schnell",
-          "description": "gradio"
-        },
-        {
-          "id": "facebook/MusicGen",
-          "name": "facebook/MusicGen",
-          "likes": 5118,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/facebook/MusicGen",
-          "description": "gradio"
-        },
-        {
-          "id": "lmarena-ai/arena-leaderboard",
-          "name": "lmarena-ai/arena-leaderboard",
-          "likes": 5044,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard",
-          "description": "static"
-        },
-        {
-          "id": "microsoft/TRELLIS",
-          "name": "microsoft/TRELLIS",
-          "likes": 4771,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/microsoft/TRELLIS",
-          "description": "gradio"
-        },
-        {
-          "id": "KingNish/OpenGPT-4o",
-          "name": "KingNish/OpenGPT-4o",
-          "likes": 4301,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/KingNish/OpenGPT-4o",
-          "description": "gradio"
-        },
-        {
-          "id": "nanotron/ultrascale-playbook",
-          "name": "nanotron/ultrascale-playbook",
-          "likes": 4148,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/nanotron/ultrascale-playbook",
-          "description": "static"
-        },
-        {
-          "id": "mrfakename/Z-Image-Turbo",
-          "name": "mrfakename/Z-Image-Turbo",
-          "likes": 3960,
-          "downloads": 0,
-          "url": "https://huggingface.co/spaces/mrfakename/Z-Image-Turbo",
-          "description": "gradio"
-        }
-      ]
-    },
     "2026-11-23": {
       "models": [
         {
@@ -12879,37 +12511,405 @@
           "description": "gradio"
         }
       ]
+    },
+    "2026-12-28": {
+      "models": [
+        {
+          "id": "Qwen/Qwen3.8-27B",
+          "name": "Qwen/Qwen3.8-27B",
+          "likes": 21656,
+          "downloads": 3139768,
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "description": "image-text-to-text"
+        },
+        {
+          "id": "Lightricks/LTX-2.5",
+          "name": "Lightricks/LTX-2.5",
+          "likes": 17642,
+          "downloads": 3776294,
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "description": "image-to-video"
+        },
+        {
+          "id": "black-forest-labs/FLUX.1-dev",
+          "name": "black-forest-labs/FLUX.1-dev",
+          "likes": 16416,
+          "downloads": 235939,
+          "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+          "description": "text-to-image"
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-R1",
+          "name": "deepseek-ai/DeepSeek-R1",
+          "likes": 13745,
+          "downloads": 2411003,
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+          "description": "text-generation"
+        },
+        {
+          "id": "Qwen/Qwen4-35B-A3B",
+          "name": "Qwen/Qwen4-35B-A3B",
+          "likes": 12016,
+          "downloads": 567520,
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "description": "image-text-to-text"
+        },
+        {
+          "id": "moonshotai/Kimi-K3",
+          "name": "moonshotai/Kimi-K3",
+          "likes": 11912,
+          "downloads": 310496,
+          "url": "https://huggingface.co/moonshotai/Kimi-K3",
+          "description": "image-text-to-text"
+        },
+        {
+          "id": "facebook/sam3",
+          "name": "facebook/sam3",
+          "likes": 9655,
+          "downloads": 923622,
+          "url": "https://huggingface.co/facebook/sam3",
+          "description": "mask-generation"
+        },
+        {
+          "id": "meta-llama/Llama-3.1-8B-Instruct",
+          "name": "meta-llama/Llama-3.1-8B-Instruct",
+          "likes": 8551,
+          "downloads": 3286821,
+          "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+          "description": "text-generation"
+        },
+        {
+          "id": "stabilityai/stable-diffusion-xl-base-1.0",
+          "name": "stabilityai/stable-diffusion-xl-base-1.0",
+          "likes": 8508,
+          "downloads": 5008402,
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+          "description": "text-to-image"
+        },
+        {
+          "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+          "name": "meta-llama/Meta-Llama-3-8B-Instruct",
+          "likes": 8279,
+          "downloads": 449901,
+          "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
+          "description": "text-generation"
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-H3",
+          "name": "MiniMaxAI/MiniMax-H3",
+          "likes": 7791,
+          "downloads": 6863263,
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+          "description": "image-text-to-video"
+        },
+        {
+          "id": "hexgrad/Kokoro-82M",
+          "name": "hexgrad/Kokoro-82M",
+          "likes": 7622,
+          "downloads": 13963636,
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+          "description": "text-to-speech"
+        },
+        {
+          "id": "Qwen/Qwen3.8-Flash-Next",
+          "name": "Qwen/Qwen3.8-Flash-Next",
+          "likes": 7560,
+          "downloads": 164792,
+          "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+          "description": "image-text-to-text"
+        },
+        {
+          "id": "black-forest-labs/FLUX.1-schnell",
+          "name": "black-forest-labs/FLUX.1-schnell",
+          "likes": 7245,
+          "downloads": 267006,
+          "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+          "description": "text-to-image"
+        },
+        {
+          "id": "CompVis/stable-diffusion-v1-4",
+          "name": "CompVis/stable-diffusion-v1-4",
+          "likes": 7070,
+          "downloads": 145645,
+          "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4",
+          "description": "text-to-image"
+        }
+      ],
+      "datasets": [
+        {
+          "id": "fka/prompts.chat",
+          "name": "fka/prompts.chat",
+          "likes": 10147,
+          "downloads": 30676,
+          "url": "https://huggingface.co/datasets/fka/prompts.chat",
+          "description": "Dataset"
+        },
+        {
+          "id": "HuggingFaceFW/fineweb",
+          "name": "HuggingFaceFW/fineweb",
+          "likes": 4059,
+          "downloads": 543208,
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+          "description": "Dataset"
+        },
+        {
+          "id": "nvidia/simready-assets",
+          "name": "nvidia/simready-assets",
+          "likes": 2980,
+          "downloads": 2873734,
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+          "description": "Dataset"
+        },
+        {
+          "id": "Anthropic/hh-rlhf",
+          "name": "Anthropic/hh-rlhf",
+          "likes": 2320,
+          "downloads": 86637,
+          "url": "https://huggingface.co/datasets/Anthropic/hh-rlhf",
+          "description": "Dataset"
+        },
+        {
+          "id": "openai/gsm8k",
+          "name": "openai/gsm8k",
+          "likes": 2088,
+          "downloads": 1994090,
+          "url": "https://huggingface.co/datasets/openai/gsm8k",
+          "description": "Dataset"
+        },
+        {
+          "id": "wikimedia/wikipedia",
+          "name": "wikimedia/wikipedia",
+          "likes": 2074,
+          "downloads": 860596,
+          "url": "https://huggingface.co/datasets/wikimedia/wikipedia",
+          "description": "Dataset"
+        },
+        {
+          "id": "ILSVRC/imagenet-1k",
+          "name": "ILSVRC/imagenet-1k",
+          "likes": 1881,
+          "downloads": 94380,
+          "url": "https://huggingface.co/datasets/ILSVRC/imagenet-1k",
+          "description": "Dataset"
+        },
+        {
+          "id": "nvidia/PhysicalAI-Autonomous-Vehicles",
+          "name": "nvidia/PhysicalAI-Autonomous-Vehicles",
+          "likes": 1848,
+          "downloads": 280185,
+          "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles",
+          "description": "Dataset"
+        },
+        {
+          "id": "roneneldan/TinyStories",
+          "name": "roneneldan/TinyStories",
+          "likes": 1772,
+          "downloads": 396250,
+          "url": "https://huggingface.co/datasets/roneneldan/TinyStories",
+          "description": "Dataset"
+        },
+        {
+          "id": "OpenAssistant/oasst1",
+          "name": "OpenAssistant/oasst1",
+          "likes": 1644,
+          "downloads": 142657,
+          "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
+          "description": "Dataset"
+        },
+        {
+          "id": "venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
+          "name": "venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
+          "likes": 1622,
+          "downloads": 464995,
+          "url": "https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
+          "description": "Dataset"
+        },
+        {
+          "id": "gaia-benchmark/GAIA",
+          "name": "gaia-benchmark/GAIA",
+          "likes": 1590,
+          "downloads": 28965,
+          "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+          "description": "Dataset"
+        },
+        {
+          "id": "HuggingFaceFW/fineweb-edu",
+          "name": "HuggingFaceFW/fineweb-edu",
+          "likes": 1573,
+          "downloads": 834645,
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+          "description": "Dataset"
+        },
+        {
+          "id": "Open-Orca/OpenOrca",
+          "name": "Open-Orca/OpenOrca",
+          "likes": 1566,
+          "downloads": 16201,
+          "url": "https://huggingface.co/datasets/Open-Orca/OpenOrca",
+          "description": "Dataset"
+        },
+        {
+          "id": "cais/hle",
+          "name": "cais/hle",
+          "likes": 1472,
+          "downloads": 69668,
+          "url": "https://huggingface.co/datasets/cais/hle",
+          "description": "Dataset"
+        }
+      ],
+      "spaces": [
+        {
+          "id": "enzostvs/deepsite",
+          "name": "enzostvs/deepsite",
+          "likes": 16546,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/enzostvs/deepsite",
+          "description": "docker"
+        },
+        {
+          "id": "open-llm-leaderboard/open_llm_leaderboard",
+          "name": "open-llm-leaderboard/open_llm_leaderboard",
+          "likes": 14184,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+          "description": "docker"
+        },
+        {
+          "id": "jbilcke-hf/ai-comic-factory",
+          "name": "jbilcke-hf/ai-comic-factory",
+          "likes": 11369,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/jbilcke-hf/ai-comic-factory",
+          "description": "docker"
+        },
+        {
+          "id": "Kwai-Kolors/Kolors-Virtual-Try-On",
+          "name": "Kwai-Kolors/Kolors-Virtual-Try-On",
+          "likes": 10246,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/Kwai-Kolors/Kolors-Virtual-Try-On",
+          "description": "gradio"
+        },
+        {
+          "id": "black-forest-labs/FLUX.1-dev",
+          "name": "black-forest-labs/FLUX.1-dev",
+          "likes": 9603,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/black-forest-labs/FLUX.1-dev",
+          "description": "gradio"
+        },
+        {
+          "id": "mteb/leaderboard",
+          "name": "mteb/leaderboard",
+          "likes": 7828,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/mteb/leaderboard",
+          "description": "docker"
+        },
+        {
+          "id": "dalle-mini/dalle-mini",
+          "name": "dalle-mini/dalle-mini",
+          "likes": 5764,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/dalle-mini/dalle-mini",
+          "description": "static"
+        },
+        {
+          "id": "AP123/IllusionDiffusion",
+          "name": "AP123/IllusionDiffusion",
+          "likes": 5463,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/AP123/IllusionDiffusion",
+          "description": "gradio"
+        },
+        {
+          "id": "black-forest-labs/FLUX.1-schnell",
+          "name": "black-forest-labs/FLUX.1-schnell",
+          "likes": 5189,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/black-forest-labs/FLUX.1-schnell",
+          "description": "gradio"
+        },
+        {
+          "id": "facebook/MusicGen",
+          "name": "facebook/MusicGen",
+          "likes": 5129,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/facebook/MusicGen",
+          "description": "gradio"
+        },
+        {
+          "id": "lmarena-ai/arena-leaderboard",
+          "name": "lmarena-ai/arena-leaderboard",
+          "likes": 5067,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard",
+          "description": "static"
+        },
+        {
+          "id": "microsoft/TRELLIS",
+          "name": "microsoft/TRELLIS",
+          "likes": 4769,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/microsoft/TRELLIS",
+          "description": "gradio"
+        },
+        {
+          "id": "KingNish/OpenGPT-4o",
+          "name": "KingNish/OpenGPT-4o",
+          "likes": 4303,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/KingNish/OpenGPT-4o",
+          "description": "gradio"
+        },
+        {
+          "id": "nanotron/ultrascale-playbook",
+          "name": "nanotron/ultrascale-playbook",
+          "likes": 4213,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/nanotron/ultrascale-playbook",
+          "description": "static"
+        },
+        {
+          "id": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+          "name": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+          "likes": 4094,
+          "downloads": 0,
+          "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+          "description": "gradio"
+        }
+      ]
     }
   },
   "items": {
     "deepseek-ai/DeepSeek-R1": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 14500,
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
       "description": "text-generation"
     },
     "black-forest-labs/FLUX.1-dev": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 576,
+      "last_seen": "2026-12-28",
+      "days_seen": 578,
       "peak_likes": 16465,
       "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
       "description": "text-to-image"
     },
     "stabilityai/stable-diffusion-xl-base-1.0": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 8531,
       "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
       "description": "text-to-image"
     },
     "CompVis/stable-diffusion-v1-4": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 7152,
       "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4",
       "description": "text-to-image"
@@ -12924,16 +12924,16 @@
     },
     "hexgrad/Kokoro-82M": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 7619,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 7622,
       "url": "https://huggingface.co/hexgrad/Kokoro-82M",
       "description": "text-to-speech"
     },
     "meta-llama/Llama-3.1-8B-Instruct": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 9245,
       "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
       "description": "text-generation"
@@ -12948,56 +12948,56 @@
     },
     "black-forest-labs/FLUX.1-schnell": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 576,
-      "peak_likes": 7233,
+      "last_seen": "2026-12-28",
+      "days_seen": 578,
+      "peak_likes": 7245,
       "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
       "description": "text-to-image"
     },
     "fka/prompts.chat": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 10130,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 10147,
       "url": "https://huggingface.co/datasets/fka/prompts.chat",
       "description": "Dataset"
     },
     "HuggingFaceFW/fineweb": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 4043,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 4059,
       "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
       "description": "Dataset"
     },
     "Anthropic/hh-rlhf": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 2657,
       "url": "https://huggingface.co/datasets/Anthropic/hh-rlhf",
       "description": "Dataset"
     },
     "Open-Orca/OpenOrca": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 1639,
       "url": "https://huggingface.co/datasets/Open-Orca/OpenOrca",
       "description": "Dataset"
     },
     "OpenAssistant/oasst1": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 1644,
       "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
       "description": "Dataset"
     },
     "openai/gsm8k": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 2244,
       "url": "https://huggingface.co/datasets/openai/gsm8k",
       "description": "Dataset"
@@ -13012,9 +13012,9 @@
     },
     "wikimedia/wikipedia": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 2072,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 2074,
       "url": "https://huggingface.co/datasets/wikimedia/wikipedia",
       "description": "Dataset"
     },
@@ -13036,105 +13036,105 @@
     },
     "HuggingFaceFW/fineweb-edu": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 1623,
       "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
       "description": "Dataset"
     },
     "open-llm-leaderboard/open_llm_leaderboard": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 14180,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 14184,
       "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
       "description": "docker"
     },
     "jbilcke-hf/ai-comic-factory": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 11367,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 11369,
       "url": "https://huggingface.co/spaces/jbilcke-hf/ai-comic-factory",
       "description": "docker"
     },
     "Kwai-Kolors/Kolors-Virtual-Try-On": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 10244,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 10246,
       "url": "https://huggingface.co/spaces/Kwai-Kolors/Kolors-Virtual-Try-On",
       "description": "gradio"
     },
     "mteb/leaderboard": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 7831,
       "url": "https://huggingface.co/spaces/mteb/leaderboard",
       "description": "docker"
     },
     "dalle-mini/dalle-mini": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 5762,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 5764,
       "url": "https://huggingface.co/spaces/dalle-mini/dalle-mini",
       "description": "static"
     },
     "AP123/IllusionDiffusion": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 5477,
       "url": "https://huggingface.co/spaces/AP123/IllusionDiffusion",
       "description": "gradio"
     },
     "facebook/MusicGen": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 5128,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 5129,
       "url": "https://huggingface.co/spaces/facebook/MusicGen",
       "description": "gradio"
     },
     "microsoft/TRELLIS": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 4776,
       "url": "https://huggingface.co/spaces/microsoft/TRELLIS",
       "description": "gradio"
     },
     "lmarena-ai/arena-leaderboard": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 5065,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 5067,
       "url": "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard",
       "description": "static"
     },
     "KingNish/OpenGPT-4o": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
       "peak_likes": 4314,
       "url": "https://huggingface.co/spaces/KingNish/OpenGPT-4o",
       "description": "gradio"
     },
     "nanotron/ultrascale-playbook": {
       "first_seen": "2026-03-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 288,
-      "peak_likes": 4211,
+      "last_seen": "2026-12-28",
+      "days_seen": 289,
+      "peak_likes": 4213,
       "url": "https://huggingface.co/spaces/nanotron/ultrascale-playbook",
       "description": "static"
     },
     "roneneldan/TinyStories": {
       "first_seen": "2026-04-07",
-      "last_seen": "2026-12-27",
-      "days_seen": 249,
-      "peak_likes": 1770,
+      "last_seen": "2026-12-28",
+      "days_seen": 250,
+      "peak_likes": 1772,
       "url": "https://huggingface.co/datasets/roneneldan/TinyStories",
       "description": "Dataset"
     },
@@ -13148,16 +13148,16 @@
     },
     "enzostvs/deepsite": {
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-27",
-      "days_seen": 200,
+      "last_seen": "2026-12-28",
+      "days_seen": 201,
       "peak_likes": 16618,
       "url": "https://huggingface.co/spaces/enzostvs/deepsite",
       "description": "docker"
     },
     "moonshotai/Kimi-K3": {
       "first_seen": "2026-07-28",
-      "last_seen": "2026-12-27",
-      "days_seen": 152,
+      "last_seen": "2026-12-28",
+      "days_seen": 153,
       "peak_likes": 12043,
       "url": "https://huggingface.co/moonshotai/Kimi-K3",
       "description": "image-text-to-text"
@@ -13172,8 +13172,8 @@
     },
     "Qwen/Qwen3.8-27B": {
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-27",
-      "days_seen": 134,
+      "last_seen": "2026-12-28",
+      "days_seen": 135,
       "peak_likes": 22179,
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
       "description": "image-text-to-text"
@@ -13188,41 +13188,41 @@
     },
     "MiniMaxAI/MiniMax-H3": {
       "first_seen": "2026-09-13",
-      "last_seen": "2026-12-27",
-      "days_seen": 103,
-      "peak_likes": 7740,
+      "last_seen": "2026-12-28",
+      "days_seen": 104,
+      "peak_likes": 7791,
       "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
       "description": "image-text-to-video"
     },
     "Qwen/Qwen3.8-Flash-Next": {
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-27",
-      "days_seen": 101,
+      "last_seen": "2026-12-28",
+      "days_seen": 102,
       "peak_likes": 7711,
       "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
       "description": "image-text-to-text"
     },
     "Lightricks/LTX-2.5": {
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-27",
-      "days_seen": 87,
-      "peak_likes": 17463,
+      "last_seen": "2026-12-28",
+      "days_seen": 88,
+      "peak_likes": 17642,
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "description": "image-to-video"
     },
     "nvidia/simready-assets": {
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-27",
-      "days_seen": 55,
-      "peak_likes": 2846,
+      "last_seen": "2026-12-28",
+      "days_seen": 56,
+      "peak_likes": 2980,
       "url": "https://huggingface.co/datasets/nvidia/simready-assets",
       "description": "Dataset"
     },
     "facebook/sam3": {
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-27",
-      "days_seen": 45,
-      "peak_likes": 9586,
+      "last_seen": "2026-12-28",
+      "days_seen": 46,
+      "peak_likes": 9655,
       "url": "https://huggingface.co/facebook/sam3",
       "description": "mask-generation"
     },
@@ -13236,9 +13236,9 @@
     },
     "nvidia/PhysicalAI-Autonomous-Vehicles": {
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-27",
-      "days_seen": 34,
-      "peak_likes": 1817,
+      "last_seen": "2026-12-28",
+      "days_seen": 35,
+      "peak_likes": 1848,
       "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles",
       "description": "Dataset"
     },
@@ -13252,9 +13252,9 @@
     },
     "ILSVRC/imagenet-1k": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-27",
-      "days_seen": 34,
-      "peak_likes": 1854,
+      "last_seen": "2026-12-28",
+      "days_seen": 35,
+      "peak_likes": 1881,
       "url": "https://huggingface.co/datasets/ILSVRC/imagenet-1k",
       "description": "Dataset"
     },
@@ -13276,41 +13276,41 @@
     },
     "meta-llama/Meta-Llama-3-8B-Instruct": {
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-27",
-      "days_seen": 25,
-      "peak_likes": 8187,
+      "last_seen": "2026-12-28",
+      "days_seen": 26,
+      "peak_likes": 8279,
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
       "description": "text-generation"
     },
     "cais/hle": {
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-27",
-      "days_seen": 21,
-      "peak_likes": 1436,
+      "last_seen": "2026-12-28",
+      "days_seen": 22,
+      "peak_likes": 1472,
       "url": "https://huggingface.co/datasets/cais/hle",
       "description": "Dataset"
     },
     "Qwen/Qwen4-35B-A3B": {
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-27",
-      "days_seen": 19,
-      "peak_likes": 11868,
+      "last_seen": "2026-12-28",
+      "days_seen": 20,
+      "peak_likes": 12016,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "description": "image-text-to-text"
     },
     "zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-27",
-      "days_seen": 19,
-      "peak_likes": 4082,
+      "last_seen": "2026-12-28",
+      "days_seen": 20,
+      "peak_likes": 4094,
       "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
       "description": "gradio"
     },
     "gaia-benchmark/GAIA": {
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-27",
-      "days_seen": 16,
-      "peak_likes": 1565,
+      "last_seen": "2026-12-28",
+      "days_seen": 17,
+      "peak_likes": 1590,
       "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
       "description": "Dataset"
     },
@@ -13324,9 +13324,9 @@
     },
     "venvoo/china-a-share-l2-level2-limit-order-book-tick-data": {
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-27",
-      "days_seen": 9,
-      "peak_likes": 1569,
+      "last_seen": "2026-12-28",
+      "days_seen": 10,
+      "peak_likes": 1622,
       "url": "https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
       "description": "Dataset"
     }
